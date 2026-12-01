@@ -1,0 +1,17 @@
+datasets
+beir
+bm25s[full]
+PyStemmer
+sentence-transformers
+torch
+numpy
+pandas
+pyyaml
+openai
+
+[dev]
+pytest
+ruff
+
+[serve]
+vllm
