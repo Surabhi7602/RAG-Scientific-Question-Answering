@@ -1,0 +1,18 @@
+{
+  "dataset": "scifact",
+  "system": "rrf",
+  "split": "test",
+  "recall@1": 0.5643888888888888,
+  "recall@5": 0.7825,
+  "recall@10": 0.8476111111111111,
+  "recall@100": 0.9483333333333334,
+  "mrr": 0.6859632373299965,
+  "ndcg@10": 0.7168048700987568,
+  "queries_evaluated": 300,
+  "queries_missing_ranking": 0,
+  "latency_ms": {
+    "mean": 6.561267099653681,
+    "median": 4.8246667720377445,
+    "p95": 8.914155839011075
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "dataset": "scifact",
+  "system": "hybrid_maxp",
+  "split": "test",
+  "recall@1": 0.5569444444444444,
+  "recall@5": 0.7472222222222222,
+  "recall@10": 0.8222222222222222,
+  "recall@100": 0.9493333333333334,
+  "mrr": 0.6694517515128244,
+  "ndcg@10": 0.6951074278644161,
+  "queries_evaluated": 300,
+  "queries_missing_ranking": 0,
+  "latency_ms": {
+    "mean": 115.59827219539632,
+    "median": 113.75537468120456,
+    "p95": 131.78846458904445
+  }
+}

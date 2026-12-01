@@ -1,0 +1,17 @@
+{
+  "dataset": "scifact",
+  "split": "dev",
+  "chunks": 5183,
+  "chunk_wordpieces": {
+    "mean": 337.1944819602547,
+    "median": 316.0,
+    "p95": 567.8999999999996,
+    "max": 1939
+  },
+  "dense_limit": 256,
+  "chunks_over_dense_limit": 3681,
+  "share_over_dense_limit": 0.710206444144318,
+  "share_of_text_cut_by_dense": 0.28919956124665913,
+  "rerank_limit": 512,
+  "chunks_over_rerank_limit_with_mean_query": 571
+}

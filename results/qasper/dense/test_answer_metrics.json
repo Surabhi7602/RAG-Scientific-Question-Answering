@@ -1,0 +1,55 @@
+{
+  "dataset": "qasper",
+  "system": "dense",
+  "split": "test",
+  "model": [
+    "google/gemma-3-27b-it"
+  ],
+  "prompt_version": "v1",
+  "text_evidence_only": false,
+  "Answer F1": 0.32164547571412494,
+  "Answer F1 by type": {
+    "extractive": 0.4051048596251769,
+    "abstractive": 0.21895296978113782,
+    "boolean": 0.15,
+    "none": 0.4
+  },
+  "Evidence F1": 0.3940238095238095,
+  "Missing predictions": 0,
+  "questions": 300,
+  "replies": {
+    "valid_json": 0.9966666666666667,
+    "answered_unanswerable": 0.10333333333333333,
+    "mean_cited_chunks": 1.1366666666666667,
+    "truncated_chunks": 0
+  },
+  "latency_ms": {
+    "generate": {
+      "mean": 2872.786497334115,
+      "median": 2687.680150003871,
+      "p95": 5346.049490002042
+    },
+    "end_to_end": {
+      "mean": 2917.7567720018365,
+      "median": 2714.0437999914866,
+      "p95": 5378.44647498714,
+      "by_stage": {
+        "dense": {
+          "mean": 32.26687866738454,
+          "median": 25.797349997446872,
+          "p95": 71.14529998361833
+        },
+        "prompt_budget": {
+          "mean": 12.703396000336701,
+          "median": 12.243499993928708,
+          "p95": 17.40168500837172
+        },
+        "generate": {
+          "mean": 2872.786497334115,
+          "median": 2687.680150003871,
+          "p95": 5346.049490002042
+        }
+      }
+    }
+  }
+}

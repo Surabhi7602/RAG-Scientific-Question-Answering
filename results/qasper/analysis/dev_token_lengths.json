@@ -1,0 +1,17 @@
+{
+  "dataset": "qasper",
+  "split": "dev",
+  "chunks": 15195,
+  "chunk_wordpieces": {
+    "mean": 99.10088845014808,
+    "median": 83.0,
+    "p95": 240.0,
+    "max": 1727
+  },
+  "dense_limit": 256,
+  "chunks_over_dense_limit": 588,
+  "share_over_dense_limit": 0.0386969397828233,
+  "share_of_text_cut_by_dense": 0.02955630021290471,
+  "rerank_limit": 512,
+  "chunks_over_rerank_limit_with_mean_query": 25
+}

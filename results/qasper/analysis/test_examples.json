@@ -1,0 +1,558 @@
+{
+  "hybrid_wins": [
+    {
+      "qid": "141f23e87c10c2d54d559881e641c983e3ec8ef3",
+      "question": "what was the baseline model?",
+      "paper": "1911.09241",
+      "gold_answers": [
+        " BERT-large",
+        "BERT-large BIBREF3"
+      ],
+      "systems": {
+        "bm25": {
+          "answer": "the baseline model",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1911.09241:s15:p0",
+              "doc_id": "1911.09241",
+              "section": "Hyperparameters of the Baseline Model",
+              "kind": "paragraph",
+              "text": "Hyperparameters used in the baseline model are shown in Table TABREF25.",
+              "is_gold": false
+            },
+            {
+              "chunk_id": "qasper:1911.09241:s8:p2",
+              "doc_id": "1911.09241",
+              "section": "Qualitative Evaluation ::: Human Solvability after the Ablation",
+              "kind": "paragraph",
+              "text": "For the other three methods, the human solvability is lower than the baseline performance. This result indicates that the questions correctly solved only by the baseline model may contain unintended biases (Case C). For example, the gap in the context word shuffle of RACE is significant (30.0% vs. 75.0%). Figure FIGREF21 shows a question that is unsolvable for humans but can be solved by the baseline model. We conjecture that while humans cannot detect biases easily, the model can exploit biases contained in the answer options and their relations to the given context.",
+              "is_gold": false
+            },
+            {
+              "chunk_id": "qasper:1911.09241:f2",
+              "doc_id": "1911.09241",
+              "section": "",
+              "kind": "float",
+              "text": "Table 2: The performances (%) of the baseline model with the ablation tests on the development set. Values in smaller font are changes (%) relative to the original baseline performance, and the rightmost column (“Rel. avg.”) shows their averages.",
+              "is_gold": false
+            }
+          ]
+        },
+        "dense": {
+          "answer": "Hyperparameters used in the baseline model are shown in Table TABREF25.",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1911.09241:s15:p0",
+              "doc_id": "1911.09241",
+              "section": "Hyperparameters of the Baseline Model",
+              "kind": "paragraph",
+              "text": "Hyperparameters used in the baseline model are shown in Table TABREF25.",
+              "is_gold": false
+            }
+          ]
+        },
+        "hybrid": {
+          "answer": "BERT-large",
+          "answer_f1": 1.0,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1911.09241:s4:p1",
+              "doc_id": "1911.09241",
+              "section": "Experiments and Further Analyses ::: Experimental Settings",
+              "kind": "paragraph",
+              "text": "Models. As the baseline model, we used BERT-large BIBREF3. We fine-tuned it on the original training set of each dataset and evaluated it on a modified development set. For $\\sigma _4$ vocabulary anonymization, we train the model after the anonymization. For ARC, MCTest, and MultiRC, we fine-tuned a model that had already been trained on RACE to see the performance gained by transfer learning BIBREF27. We report the hyperparameters of our models in Appendix C. Although we trained the baseline model on the original training set, it is assumed that the upper-bound performance can be achieved by a model trained on the modified training set. Therefore, in Section SECREF16, we also see the extent to which the performance improves when the model is trained on the modified training set.",
+              "is_gold": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "qid": "cb7a00233502c4b7801d34bc95d6d22d79776ae8",
+      "question": "what dataset did they use?",
+      "paper": "1603.08868",
+      "gold_answers": [
+        "a subset of COCTAILL",
+        "a subset of COCTAILL, a corpus of course books covering five CEFR levels (A1-C1)",
+        "subset of COCTAILL"
+      ],
+      "systems": {
+        "bm25": {
+          "answer": "our dataset",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1603.08868:s2:p2",
+              "doc_id": "1603.08868",
+              "section": "Features",
+              "kind": "paragraph",
+              "text": "Lexical (Lex): Similar to BIBREF8 , we used information from the Kelly list BIBREF21 , a lexical resource providing a CEFR level and frequencies per lemma based on a corpus of web texts. Thus, this word list is entirely independent from our dataset. Instead of percentages, we used incidence scores (IncSc) per 1000 words to reduce the influence of sentence length on feature values. The IncSc of a category was computed as 1000 divided by the number of tokens in the text or sentence multiplied by the count of the category in the sentence. We calculated the IncSc of words belonging to each CEFR level (#6 - #11). In features #12 and #13 we considered difficult all tokens whose level was above the CEFR level of the text or sentence. We computed also the IncSc of tokens not present in the Kelly list (#14), tokens for which the lemmatizer did not find a corresponding lemma form (# 15), as well as average log frequencies (#16).",
+              "is_gold": false
+            }
+          ]
+        },
+        "dense": {
+          "answer": "our datasets",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1603.08868:s0:p5",
+              "doc_id": "1603.08868",
+              "section": "Introduction",
+              "kind": "paragraph",
+              "text": "In the following sections, we first describe our datasets (section SECREF2 ) and features (section SECREF3 ), then we present the details and the results of our experiments in section SECREF4 . Finally, section SECREF5 concludes our work and outlines further directions of research within this area.",
+              "is_gold": false
+            }
+          ]
+        },
+        "hybrid": {
+          "answer": "COCTAILL, a corpus of course books covering five CEFR levels (A1-C1)",
+          "answer_f1": 0.9090909090909091,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1603.08868:s1:p0",
+              "doc_id": "1603.08868",
+              "section": "Datasets",
+              "kind": "paragraph",
+              "text": "Our dataset is a subset of COCTAILL, a corpus of course books covering five CEFR levels (A1-C1) BIBREF19 . This corpus consists of twelve books (from four different publishers) whose usability and level have been confirmed by Swedish L2 teachers. The course books have been annotated both content-wise (e.g. exercises, lists) and linguistically (e.g. with POS and dependency tags) BIBREF19 . We collected a total of 867 texts (reading passages) from this corpus. We excluded texts that are primarily based on dialogues from the current experiments due to their specific linguistic structure, with the aim of scaling down differences connected to text genres rather than linguistic complexity. We plan to study the readability of dialogues and compare them to non-dialogue texts in the future.",
+              "is_gold": true
+            },
+            {
+              "chunk_id": "qasper:1603.08868:s1:p1",
+              "doc_id": "1603.08868",
+              "section": "Datasets",
+              "kind": "paragraph",
+              "text": "Besides reading passages, i.e. texts, the COCTAILL corpus contains a number of sentences independent from each other, i.e. not forming a coherent text, in the form of lists of sentences and language examples. This latter category consists of sentences illustrating the use of specific grammatical patterns or lexical items. Collecting these sentences, we built a sentence-level dataset consisting of 1874 instances. The information encoded in the content-level annotation of COCTAILL (XML tags list, language_example and the attribute unit) enabled us to include only complete sentences and exclude sentences containing gaps and units larger or smaller than a sentence (e.g. texts, phrases, single words etc.). The CEFR level of both sentences and texts has been derived from the CEFR level of the lesson (chapter) they appeared in. In Table TABREF3 , columns 2-5 give an overview of the distribution of texts across levels and their mean length in sentences. The distribution of sentences per level is presented in the last two columns of Table TABREF3 . COCTAILL contained a somewhat more limited amount of B2 and C1 level sentences in the form of lists and language examples, possibly because learners handle larger linguistic units with more ease at higher proficiency levels.",
+              "is_gold": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "qid": "90dde59e1857a0d2b1ee4615ab017fee0741f29f",
+      "question": "How did they identify what language the text was?",
+      "paper": "1911.12893",
+      "gold_answers": [
+        " We used NanigoNet, a language detector based on GCNNs",
+        "NanigoNet",
+        "used NanigoNet, a language detector based on GCNNs (Gated Convolutional Neural Networks) BIBREF17 that supports human languages as well as programming languages"
+      ],
+      "systems": {
+        "bm25": {
+          "answer": "Unanswerable",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": []
+        },
+        "dense": {
+          "answer": "Unanswerable",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": []
+        },
+        "hybrid": {
+          "answer": "We used NanigoNet, a language detector based on GCNNs that supports human languages as well as programming languages.",
+          "answer_f1": 0.8421052631578947,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1911.12893:s7:p0",
+              "doc_id": "1911.12893",
+              "section": "Data Filtering ::: Language Detection",
+              "kind": "paragraph",
+              "text": "Due to its nature, repositories on GitHub contain a large amount of code (in programming language) as well as natural language texts. We used NanigoNet, a language detector based on GCNNs (Gated Convolutional Neural Networks) BIBREF17 that supports human languages as well as programming languages. Specifically, we ran the language detector against both the source and the target and discarded all the edits where either is determined as written in a non-human language. We also discarded an edit if the detected language doesn't match between the source and the target. This left us with a total of 203,270 commits and 353,055 edits, which are all included in the final dataset.",
+              "is_gold": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "generation_failure": [
+    {
+      "qid": "00c443f8d32d6baf7c7cea8f4ca9fa749532ccfd",
+      "question": "What language is this dataset in?",
+      "paper": "1612.00866",
+      "gold_answers": [
+        "English"
+      ],
+      "systems": {
+        "bm25": {
+          "answer": "450 English-language news sites",
+          "answer_f1": 0,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1612.00866:s10:p0",
+              "doc_id": "1612.00866",
+              "section": "The Phoenix Dataset",
+              "kind": "paragraph",
+              "text": "The Phoenix dataset is an attempt to take both the new advances in event data described above, along with decades of knowledge regarding best practices, in order to create a new iteration of event data. The dataset makes use of 450 English-language news sites, which are each scraped every hour for new content. New data is generated on a daily basis, coded according to the CAMEO event ontology, with an average of 2,200 events generated per day. The full dataset examined here contains 254,060 total events spread across 102 days of generated data. Based on publicly available information, the project also makes use of the most up-to-date actor dictionaries of any available machine-coded event dataset.",
+              "is_gold": true
+            }
+          ]
+        },
+        "dense": {
+          "answer": "450 English-language news sites",
+          "answer_f1": 0,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1612.00866:s10:p0",
+              "doc_id": "1612.00866",
+              "section": "The Phoenix Dataset",
+              "kind": "paragraph",
+              "text": "The Phoenix dataset is an attempt to take both the new advances in event data described above, along with decades of knowledge regarding best practices, in order to create a new iteration of event data. The dataset makes use of 450 English-language news sites, which are each scraped every hour for new content. New data is generated on a daily basis, coded according to the CAMEO event ontology, with an average of 2,200 events generated per day. The full dataset examined here contains 254,060 total events spread across 102 days of generated data. Based on publicly available information, the project also makes use of the most up-to-date actor dictionaries of any available machine-coded event dataset.",
+              "is_gold": true
+            }
+          ]
+        },
+        "hybrid": {
+          "answer": "450 English-language news sites",
+          "answer_f1": 0,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1612.00866:s10:p0",
+              "doc_id": "1612.00866",
+              "section": "The Phoenix Dataset",
+              "kind": "paragraph",
+              "text": "The Phoenix dataset is an attempt to take both the new advances in event data described above, along with decades of knowledge regarding best practices, in order to create a new iteration of event data. The dataset makes use of 450 English-language news sites, which are each scraped every hour for new content. New data is generated on a daily basis, coded according to the CAMEO event ontology, with an average of 2,200 events generated per day. The full dataset examined here contains 254,060 total events spread across 102 days of generated data. Based on publicly available information, the project also makes use of the most up-to-date actor dictionaries of any available machine-coded event dataset.",
+              "is_gold": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "qid": "08202b800a946b8283c2684e23b51c0ec1e8b2ac",
+      "question": "What are the new deep learning models discussed in the paper?",
+      "paper": "1909.01860",
+      "gold_answers": [
+        "Stacked Attention Networks BIBREF11, Teney et al. Model BIBREF13, Neural-Symbolic VQA BIBREF23, Focal Visual Text Attention (FVTA) BIBREF24, Pythia v1.0 BIBREF27, Differential Networks BIBREF19:",
+        "Vanilla VQA, Stacked Attention Networks, Teney et al. Model, Neural-Symbolic VQA, Focal Visual Text Attention (FVTA), Pythia v1.0, Differential Networks"
+      ],
+      "systems": {
+        "bm25": {
+          "answer": "VGGNet, Inception, ResNet, and LSTM",
+          "answer_f1": 0,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1909.01860:s0:p1",
+              "doc_id": "1909.01860",
+              "section": "Introduction",
+              "kind": "paragraph",
+              "text": "The advancements in the field of deep learning have certainly helped to develop systems for the task of Image Question Answering. Krizhevsky et al BIBREF1 proposed the AlexNet model, which created a revolution in the computer vision domain. The paper introduced the concept of Convolution Neural Networks (CNN) to the mainstream computer vision application. Later many authors have worked on CNN, which has resulted in robust, deep learning models like VGGNet BIBREF2, Inception BIBREF3, ResNet BIBREF4, and etc. Similarly, the recent advancements in natural language processing area based on deep learning have improved the text understanding prforance as well. The first major algorithm in the context of text processing is considered to be the Recurrent Neural Networks (RNN) BIBREF5 which introduced the concept of prior context for time series based data. This architecture helped the growth of machine text understanding which gave new boundaries to machine translation, text classification and contextual understanding. Another major breakthrough in the domain was the introduction of Long-Short Term Memory (LSTM) architecture BIBREF6 which improvised over the RNN by introducing a context cell which stores the prior relevant information.",
+              "is_gold": false
+            }
+          ]
+        },
+        "dense": {
+          "answer": "VGGNet, Inception, ResNet, Stacked Attention Networks, and Teney et al. model",
+          "answer_f1": 0.45161290322580644,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1909.01860:s3:p1",
+              "doc_id": "1909.01860",
+              "section": "Experimental Results and Analysis",
+              "kind": "paragraph",
+              "text": "As part of this survey, we also implemented different methods over different datasets and performed the experiments. We considered the following three models for our experiments, 1) the baseline Vanilla VQA model BIBREF0 which uses the VGG16 CNN architecture BIBREF2 and LSTMs BIBREF6, 2) the Stacked Attention Networks BIBREF11 architecture, and 3) the 2017 VQA challenge winner Teney et al. model BIBREF13. We considered the widely adapted datasets such as standard VQA dataset BIBREF0 and Visual7W dataset BIBREF8 for the experiments. We used the Adam Optimizer for all models with Cross-Entropy loss function. Each model is trained for 100 epochs for each dataset.",
+              "is_gold": false
+            },
+            {
+              "chunk_id": "qasper:1909.01860:s0:p1",
+              "doc_id": "1909.01860",
+              "section": "Introduction",
+              "kind": "paragraph",
+              "text": "The advancements in the field of deep learning have certainly helped to develop systems for the task of Image Question Answering. Krizhevsky et al BIBREF1 proposed the AlexNet model, which created a revolution in the computer vision domain. The paper introduced the concept of Convolution Neural Networks (CNN) to the mainstream computer vision application. Later many authors have worked on CNN, which has resulted in robust, deep learning models like VGGNet BIBREF2, Inception BIBREF3, ResNet BIBREF4, and etc. Similarly, the recent advancements in natural language processing area based on deep learning have improved the text understanding prforance as well. The first major algorithm in the context of text processing is considered to be the Recurrent Neural Networks (RNN) BIBREF5 which introduced the concept of prior context for time series based data. This architecture helped the growth of machine text understanding which gave new boundaries to machine translation, text classification and contextual understanding. Another major breakthrough in the domain was the introduction of Long-Short Term Memory (LSTM) architecture BIBREF6 which improvised over the RNN by introducing a context cell which stores the prior relevant information.",
+              "is_gold": false
+            }
+          ]
+        },
+        "hybrid": {
+          "answer": "VGGNet, Inception, ResNet, LSTM",
+          "answer_f1": 0,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1909.01860:s0:p1",
+              "doc_id": "1909.01860",
+              "section": "Introduction",
+              "kind": "paragraph",
+              "text": "The advancements in the field of deep learning have certainly helped to develop systems for the task of Image Question Answering. Krizhevsky et al BIBREF1 proposed the AlexNet model, which created a revolution in the computer vision domain. The paper introduced the concept of Convolution Neural Networks (CNN) to the mainstream computer vision application. Later many authors have worked on CNN, which has resulted in robust, deep learning models like VGGNet BIBREF2, Inception BIBREF3, ResNet BIBREF4, and etc. Similarly, the recent advancements in natural language processing area based on deep learning have improved the text understanding prforance as well. The first major algorithm in the context of text processing is considered to be the Recurrent Neural Networks (RNN) BIBREF5 which introduced the concept of prior context for time series based data. This architecture helped the growth of machine text understanding which gave new boundaries to machine translation, text classification and contextual understanding. Another major breakthrough in the domain was the introduction of Long-Short Term Memory (LSTM) architecture BIBREF6 which improvised over the RNN by introducing a context cell which stores the prior relevant information.",
+              "is_gold": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "qid": "0bb97991fc297aa5aed784568de52d5b9121f920",
+      "question": "what state of the art methods are compared to?",
+      "paper": "1708.07690",
+      "gold_answers": [
+        "CLASSY04, ICSI, Submodular, DPP and RegSum.",
+        "CLASSY04, ICSI, Submodular, DPP, RegSum"
+      ],
+      "systems": {
+        "bm25": {
+          "answer": "summaries generated by a selection of these methods",
+          "answer_f1": 0,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1708.07690:s5:p0",
+              "doc_id": "1708.07690",
+              "section": "Baselines & Evaluation",
+              "kind": "paragraph",
+              "text": " BIBREF6 published SumRepo, a repository of summaries for the DUC2004 dataset generated by several baseline and state-of-the-art methods . We evaluate summaries generated by a selection of these methods on the same data that we use for testing. We calculate Rouge scores with the Rouge toolkit BIBREF9 . In order to compare our results to BIBREF6 we use the same Rouge settings as they do and report results for Rouge-1, Rouge-2 and Rouge-4 recall. The baselines include a basic centroid-based model without an anti-redundancy filter and feature reduction.",
+              "is_gold": true
+            }
+          ]
+        },
+        "dense": {
+          "answer": "the introduced centroid variants",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1708.07690:s8:p3",
+              "doc_id": "1708.07690",
+              "section": "Results",
+              "kind": "paragraph",
+              "text": "The global + new-TF-IDF variant outperforms all but the DPP model in Rouge-1 recall. The global + N-first variant outperforms all other models in Rouge-2 recall. However, the Rouge scores of the SOTA methods and the introduced centroid variants are in a very similar range.",
+              "is_gold": false
+            }
+          ]
+        },
+        "hybrid": {
+          "answer": "simple modifications to the centroid-based method",
+          "answer_f1": 0,
+          "gold_in_top5": true,
+          "cited": [
+            {
+              "chunk_id": "qasper:1708.07690:s11:p0",
+              "doc_id": "1708.07690",
+              "section": "Conclusion",
+              "kind": "paragraph",
+              "text": "In this paper we show that simple modifications to the centroid-based method can bring its performance to the same level as state-of-the-art methods on the DUC2004 dataset. The resulting summarization methods are unsupervised, efficient and do not require complicated feature engineering or training.",
+              "is_gold": false
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "retrieval_failure": [
+    {
+      "qid": "00db191facf903cef18fb1727d1cab638c277e0a",
+      "question": "What sized character n-grams do they use?",
+      "paper": "1906.05506",
+      "gold_answers": [
+        "2, 3 and 4",
+        "cahr3-MS-vec, char4-MS-vec, char2-MS-vec",
+        "char3"
+      ],
+      "systems": {
+        "bm25": {
+          "answer": "character 3-gram",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1906.05506:s3:p2",
+              "doc_id": "1906.05506",
+              "section": "Multi-dimensional Self-attention",
+              "kind": "paragraph",
+              "text": "Let us consider the case where an input word is `the' and we use character 3-gram in Figure FIGREF4 . We prepare special characters `' and `$' to represent the beginning and end of the word, respectively. Then, `the' is composed of three character 3-grams: `th', `the', and `he$'. We multiply the embeddings of these 3-grams by transformation matrix INLINEFORM0 and apply the softmax function to each row as in Equation . As a result of the softmax, we obtain a matrix that contains weights for each embedding. The size of the computed matrix is identical to the input embedding matrix: INLINEFORM1 . We then compute Equation EQREF7 , i.e., the weighted sum of the embeddings, and add the resulting vector to the word embedding of `the'. Finally, we input the vector into an RNN to predict the next word.",
+              "is_gold": false
+            },
+            {
+              "chunk_id": "qasper:1906.05506:f0",
+              "doc_id": "1906.05506",
+              "section": "",
+              "kind": "float",
+              "text": "Figure 1: Overview of the proposed method. The proposed method computes charn-MS-vec from character n-gram (3- gram in this figure) embeddings and inputs the sum of it and the standard word embedding into an RNN.",
+              "is_gold": false
+            }
+          ]
+        },
+        "dense": {
+          "answer": "character 3-gram",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1906.05506:f0",
+              "doc_id": "1906.05506",
+              "section": "",
+              "kind": "float",
+              "text": "Figure 1: Overview of the proposed method. The proposed method computes charn-MS-vec from character n-gram (3- gram in this figure) embeddings and inputs the sum of it and the standard word embedding into an RNN.",
+              "is_gold": false
+            },
+            {
+              "chunk_id": "qasper:1906.05506:s3:p2",
+              "doc_id": "1906.05506",
+              "section": "Multi-dimensional Self-attention",
+              "kind": "paragraph",
+              "text": "Let us consider the case where an input word is `the' and we use character 3-gram in Figure FIGREF4 . We prepare special characters `' and `$' to represent the beginning and end of the word, respectively. Then, `the' is composed of three character 3-grams: `th', `the', and `he$'. We multiply the embeddings of these 3-grams by transformation matrix INLINEFORM0 and apply the softmax function to each row as in Equation . As a result of the softmax, we obtain a matrix that contains weights for each embedding. The size of the computed matrix is identical to the input embedding matrix: INLINEFORM1 . We then compute Equation EQREF7 , i.e., the weighted sum of the embeddings, and add the resulting vector to the word embedding of `the'. Finally, we input the vector into an RNN to predict the next word.",
+              "is_gold": false
+            },
+            {
+              "chunk_id": "qasper:1906.05506:s2:p1",
+              "doc_id": "1906.05506",
+              "section": "Incorporating Character nn-gram Embeddings",
+              "kind": "paragraph",
+              "text": "Figure FIGREF4 is the overview of the proposed method using character 3-gram embeddings (char3-MS-vec). As illustrated in this figure, our proposed method regards the sum of char3-MS-vec and the standard word embedding as an input of an RNN. In other words, let INLINEFORM0 be char INLINEFORM1 -MS-vec and we replace Equation with the following: DISPLAYFORM0 ",
+              "is_gold": false
+            }
+          ]
+        },
+        "hybrid": {
+          "answer": "character 3-gram",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1906.05506:f0",
+              "doc_id": "1906.05506",
+              "section": "",
+              "kind": "float",
+              "text": "Figure 1: Overview of the proposed method. The proposed method computes charn-MS-vec from character n-gram (3- gram in this figure) embeddings and inputs the sum of it and the standard word embedding into an RNN.",
+              "is_gold": false
+            },
+            {
+              "chunk_id": "qasper:1906.05506:s2:p1",
+              "doc_id": "1906.05506",
+              "section": "Incorporating Character nn-gram Embeddings",
+              "kind": "paragraph",
+              "text": "Figure FIGREF4 is the overview of the proposed method using character 3-gram embeddings (char3-MS-vec). As illustrated in this figure, our proposed method regards the sum of char3-MS-vec and the standard word embedding as an input of an RNN. In other words, let INLINEFORM0 be char INLINEFORM1 -MS-vec and we replace Equation with the following: DISPLAYFORM0 ",
+              "is_gold": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "qid": "11a3af3f056e0fb5559fe5cbff1640e022732735",
+      "question": "Do they compare to non-lexicon methods?",
+      "paper": "1612.05202",
+      "gold_answers": [
+        "Yes"
+      ],
+      "systems": {
+        "bm25": {
+          "answer": "This approach obtains results comparable to the SMT approach.",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1612.05202:s5:p3",
+              "doc_id": "1612.05202",
+              "section": "Results",
+              "kind": "paragraph",
+              "text": "The BWE (Bilingual Word Embeddings) system consists in translating the sentiment lexicons with our method. This approach obtains results comparable to the SMT approach. The main advantage of this approach is to be able to generalize on words unknown to the SMT system.",
+              "is_gold": false
+            }
+          ]
+        },
+        "dense": {
+          "answer": "Many methods have been proposed for extending polarity lexicons",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1612.05202:s1:p0",
+              "doc_id": "1612.05202",
+              "section": "Related Work",
+              "kind": "paragraph",
+              "text": "Many methods have been proposed for extending polarity lexicons: propagate polarity along thesaurus relations BIBREF8 , BIBREF9 , BIBREF10 or use cooccurrence statistics to identify similar words BIBREF11 , BIBREF12 .",
+              "is_gold": false
+            }
+          ]
+        },
+        "hybrid": {
+          "answer": "Systems denoted BIBREF21 , BIBREF22 , BIBREF23 are baselines that correspond respectively to unsupervised, supervised and semi-supervised approaches for generating the lexicon.",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1612.05202:s5:p1",
+              "doc_id": "1612.05202",
+              "section": "Results",
+              "kind": "paragraph",
+              "text": "Systems denoted BIBREF21 , BIBREF22 , BIBREF23 are baselines that correspond respectively to unsupervised, supervised and semi-supervised approaches for generating the lexicon. We observe that adding sentiment lexicons improves performance.",
+              "is_gold": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "qid": "173060673cb15910cc310058bbb9750614abda52",
+      "question": "How does publicity bias the dataset?",
+      "paper": "1905.08392",
+      "gold_answers": [
+        "Unanswerable"
+      ],
+      "systems": {
+        "bm25": {
+          "answer": "popularity gained by publicity",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1905.08392:s0:p2",
+              "doc_id": "1905.08392",
+              "section": "Introduction",
+              "kind": "paragraph",
+              "text": "We address the data bias issue as much as possible by carefully analyzing the relationships of different variables in the data generating process. We use a Causal Diagram BIBREF5 , BIBREF6 to analyze and remove the effects of the data bias (e.g., the speakers' reputations, popularity gained by publicity, etc.) in our prediction model. In order to make the prediction model less biased to the speakers' race and gender, we confine our analysis to the transcripts only. Besides, we normalize the ratings to remove the effects of the unwanted variables such as the speakers' reputations, publicity, contemporary hot topics, etc.",
+              "is_gold": false
+            }
+          ]
+        },
+        "dense": {
+          "answer": "popularity gained by publicity",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1905.08392:s0:p2",
+              "doc_id": "1905.08392",
+              "section": "Introduction",
+              "kind": "paragraph",
+              "text": "We address the data bias issue as much as possible by carefully analyzing the relationships of different variables in the data generating process. We use a Causal Diagram BIBREF5 , BIBREF6 to analyze and remove the effects of the data bias (e.g., the speakers' reputations, popularity gained by publicity, etc.) in our prediction model. In order to make the prediction model less biased to the speakers' race and gender, we confine our analysis to the transcripts only. Besides, we normalize the ratings to remove the effects of the unwanted variables such as the speakers' reputations, publicity, contemporary hot topics, etc.",
+              "is_gold": false
+            }
+          ]
+        },
+        "hybrid": {
+          "answer": "popularity gained by publicity",
+          "answer_f1": 0,
+          "gold_in_top5": false,
+          "cited": [
+            {
+              "chunk_id": "qasper:1905.08392:s0:p2",
+              "doc_id": "1905.08392",
+              "section": "Introduction",
+              "kind": "paragraph",
+              "text": "We address the data bias issue as much as possible by carefully analyzing the relationships of different variables in the data generating process. We use a Causal Diagram BIBREF5 , BIBREF6 to analyze and remove the effects of the data bias (e.g., the speakers' reputations, popularity gained by publicity, etc.) in our prediction model. In order to make the prediction model less biased to the speakers' race and gender, we confine our analysis to the transcripts only. Besides, we normalize the ratings to remove the effects of the unwanted variables such as the speakers' reputations, publicity, contemporary hot topics, etc.",
+              "is_gold": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "qasper",
+  "system": "rrf",
+  "split": "test",
+  "recall@1": 0.24433712153880036,
+  "recall@5": 0.5951308410771061,
+  "recall@10": 0.7651556466484731,
+  "mrr": 0.4860100220543768,
+  "evidence_f1@5": 0.24980957016027933,
+  "queries_evaluated": 1351,
+  "queries_missing_ranking": 0,
+  "latency_ms": {
+    "mean": 4.174858253750537,
+    "median": 3.9538999990327284,
+    "p95": 4.956750002747867
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "dataset": "qasper",
+  "split": "dev",
+  "k": 5,
+  "a": "bm25",
+  "b": "dense",
+  "questions": 923,
+  "hit_rule": "a question is a hit if any annotator's gold chunk is in the top k",
+  "questions_by_group": {
+    "both": {
+      "count": 387,
+      "share": 0.419284940411701,
+      "rrf_hit_rate": 0.9767441860465116,
+      "hybrid_hit_rate": 0.9534883720930233
+    },
+    "only_bm25": {
+      "count": 170,
+      "share": 0.18418201516793067,
+      "rrf_hit_rate": 0.6823529411764706,
+      "hybrid_hit_rate": 0.7941176470588235
+    },
+    "only_dense": {
+      "count": 137,
+      "share": 0.14842903575297942,
+      "rrf_hit_rate": 0.6423357664233577,
+      "hybrid_hit_rate": 0.6131386861313869
+    },
+    "neither": {
+      "count": 229,
+      "share": 0.24810400866738894,
+      "rrf_hit_rate": 0.056768558951965066,
+      "hybrid_hit_rate": 0.2925764192139738
+    }
+  },
+  "hit_rate": {
+    "bm25": 0.6034669555796316,
+    "dense": 0.5677139761646804,
+    "bm25_or_dense": 0.7518959913326111,
+    "rrf": 0.6446370530877573,
+    "hybrid": 0.7096424702058505
+  },
+  "gold_chunks_by_group": {
+    "both": {
+      "count": 390,
+      "share": 0.19597989949748743
+    },
+    "only_bm25": {
+      "count": 311,
+      "share": 0.15628140703517587
+    },
+    "only_dense": {
+      "count": 278,
+      "share": 0.13969849246231156
+    },
+    "neither": {
+      "count": 1011,
+      "share": 0.5080402010050251
+    }
+  },
+  "mean_topk_overlap": 0.3761646803900325
+}
