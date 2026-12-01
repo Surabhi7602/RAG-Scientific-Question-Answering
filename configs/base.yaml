@@ -1,0 +1,7 @@
+seed: 42
+paths:
+  data: data/processed
+  indexes: indexes
+  runs: runs
+  results: results
+k_values: [1, 5, 10]

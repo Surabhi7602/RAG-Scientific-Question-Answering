@@ -1,0 +1,15 @@
+# Answer generation via the private Windows SSH tunnel to Kepler3.
+# --model and --base-url (or VLLM_BASE_URL) override the connection defaults.
+# The prompt version lives in src/rag/generation/prompt.py (PROMPT_VERSION), next to the prompt.
+model: google/gemma-3-27b-it
+base_url: http://127.0.0.1:18000/v1
+serving: vllm
+context_window: 8192
+workers: 4
+timeout_seconds: 60
+retries: 2
+temperature: 0
+seed: 42
+max_tokens: 256
+top_k: 5              # chunks given to the generator, as in the proposal
+max_chunk_words: 400  # initial cap; vLLM counts the actual chat tokens before generation
